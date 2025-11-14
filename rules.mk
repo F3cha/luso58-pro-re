@@ -1,0 +1,9 @@
+LTO_ENABLE = yes            # Link Time Optimization enabled
+BOOTMAGIC_ENABLE = no       # Enable Bootmagic Lite
+OLED_ENABLE = no
+VIA_ENABLE = yes 	  # Enable VIA support
+MOUSEKEY_ENABLE = no
+ENCODER_ENABLE = yes
+EXTRAKEY_ENABLE = yes
+LTO_ENABLE = yes
+RGBLIGHT_ENABLE = no
